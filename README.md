@@ -13,7 +13,7 @@ whatever the table said last.
 
 ## What one request costs today, on all 108 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-01**. The 12 cheapest of 108:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-02**. The 12 cheapest of 108:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160
 | **$0.0091** | $274.12 | GLM 5.2 | $0.006 | flat |
 | **$0.0095** | $284.05 | MiMo-V2.6-Pro | $0.0036 | flat |
 | **$0.0106** | $319.15 | Nemotron 3.5 Super VL | $0.02 | flat |
-| **$0.0122** | $364.53 | GLM 5.3 Flash | $0.03 | flat |
+| **$0.0145** | $434.96 | GLM 5.3 Flash | $0.03 | flat |
 | **$0.0146** | $438.44 | Solar Pro 4 | $0.03 | flat |
 | **$0.0163** | $488.19 | Hy4 | $0.021 | flat |
 
@@ -41,11 +41,11 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
 | GLM 5.2 | 26 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
-| GLM 5.3 Flash | 40 | 12.86% → 98.46% | Relace | Pareto Inference | **+235.2%** |
-| GLM 5.3 | 50 | 5.0% → 100.72% | Relace | Pearl Research | **+38.4%** |
-| Kimi K3 | 29 | 10.0% → 99.35% | Relace | KT | **+33.0%** |
-| Kimi K3.1 Pro | 35 | 5.0% → 83.23% | Relace | Decart | **+20.1%** |
+| GLM 5.3 Flash | 38 | 12.86% → 98.46% | Relace | Pareto Inference | **+235.2%** |
+| GLM 5.3 | 51 | 5.0% → 100.72% | Relace | Pearl Research | **+38.4%** |
+| Kimi K3.1 Pro | 35 | 5.0% → 83.23% | Relace | Sail Research | **+30.9%** |
 | Beam 1.0 501B A23B | 5 | 10.0% → 20.0% | Nebius | CoreWeave | **+14.1%** |
+| Nemotron 3 Ultra | 8 | 20.0% → 40.0% | KT | DeepInfra | **+14.0%** |
 
 The other 8 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
