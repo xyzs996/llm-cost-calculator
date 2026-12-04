@@ -13,7 +13,7 @@ whatever the table said last.
 
 ## What one request costs today, on all 109 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-03**. The 12 cheapest of 109:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-04**. The 12 cheapest of 109:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -42,9 +42,9 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 | --- | --- | --- | --- | --- | --- |
 | GLM 5.2 | 25 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
 | GLM 5.3 Flash | 37 | 12.86% → 98.46% | Relace | Pareto Inference | **+235.2%** |
-| DeepSeek V4 Pro 0423 | 10 | 7.69% → 22.8% | Relace | Baidu | **+107.4%** |
-| GLM 5.3 | 50 | 5.0% → 100.72% | Wafer | Pearl Research | **+36.3%** |
-| Kimi K3.1 Pro | 34 | 5.0% → 83.23% | Relace | Sail Research | **+30.9%** |
+| DeepSeek V4 Pro 0423 | 10 | 7.69% → 22.47% | Relace | SiliconFlow | **+96.4%** |
+| GLM 5.3 | 48 | 5.0% → 100.72% | Wafer | Pearl Research | **+36.3%** |
+| Kimi K3.1 Pro | 33 | 5.0% → 83.23% | Relace | Sail Research | **+30.9%** |
 | Beam 1.0 501B A23B | 5 | 10.0% → 20.0% | Nebius | CoreWeave | **+14.1%** |
 
 The other 7 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
