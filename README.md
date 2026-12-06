@@ -13,7 +13,7 @@ whatever the table said last.
 
 ## What one request costs today, on all 110 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-05**. The 12 cheapest of 110:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-06**. The 12 cheapest of 110:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -40,14 +40,14 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
-| DeepSeek V4 Pro 0423 | 10 | 7.69% → 92.17% | Relace | Baidu | **+619.7%** |
-| GLM 5.2 | 25 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
+| GLM 5.2 | 26 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
 | GLM 5.3 Flash | 37 | 12.86% → 98.46% | Relace | Pareto Inference | **+235.2%** |
 | GLM 5.1 | 6 | 10.0% → 50.42% | Baidu | Chutes | **+55.9%** |
-| GLM 5.3 | 48 | 5.0% → 100.72% | Wafer | Pearl Research | **+36.3%** |
+| GLM 5.3 | 47 | 5.0% → 100.72% | Wafer | Pearl Research | **+36.3%** |
 | Kimi K3.1 Pro | 34 | 5.0% → 83.23% | Relace | Sail Research | **+30.9%** |
+| Beam 1.0 501B A23B | 5 | 10.0% → 20.0% | Nebius | CoreWeave | **+14.1%** |
 
-The other 5 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
+The other 6 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
 `Overpay` is what routing on the visible column costs you against routing on the bill, at the same cache-hit mix as the table above. Closed-weight models do not appear here: their resellers all bill a cache read at the vendor's mandated fraction of their own input price, so the row really is one price. Every figure comes from OpenRouter's per-model endpoint list and is refreshed with the rest of the table.
 
