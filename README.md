@@ -13,7 +13,7 @@ whatever the table said last.
 
 ## What one request costs today, on all 110 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-06**. The 12 cheapest of 110:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-07**. The 12 cheapest of 110:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160
 | **$0.0091** | $274.12 | GLM 5.2 | $0.006 | flat |
 | **$0.0095** | $284.05 | MiMo-V2.6-Pro | $0.0036 | flat |
 | **$0.0106** | $319.15 | Nemotron 3.5 Super VL | $0.02 | flat |
-| **$0.0145** | $434.96 | GLM 5.3 Flash | $0.03 | flat |
+| **$0.0122** | $364.53 | GLM 5.3 Flash | $0.03 | flat |
 | **$0.0146** | $438.44 | Solar Pro 4 | $0.03 | flat |
 
 `$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 110 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
@@ -40,9 +40,9 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
-| GLM 5.2 | 26 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
+| GLM 5.2 | 25 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
 | GLM 5.3 Flash | 37 | 12.86% → 98.46% | Relace | Pareto Inference | **+235.2%** |
-| GLM 5.1 | 6 | 10.0% → 50.42% | Baidu | Chutes | **+55.9%** |
+| DeepSeek V4 Pro 0423 | 10 | 7.69% → 22.47% | Relace | SiliconFlow | **+96.4%** |
 | GLM 5.3 | 47 | 5.0% → 100.72% | Wafer | Pearl Research | **+36.3%** |
 | Kimi K3.1 Pro | 34 | 5.0% → 83.23% | Relace | Sail Research | **+30.9%** |
 | Beam 1.0 501B A23B | 5 | 10.0% → 20.0% | Nebius | CoreWeave | **+14.1%** |
