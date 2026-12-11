@@ -13,7 +13,7 @@ whatever the table said last.
 
 ## What one request costs today, on all 111 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-10**. The 12 cheapest of 111:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-11**. The 12 cheapest of 111:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -41,13 +41,13 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
 | GLM 5.2 | 24 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
-| GLM 5.3 Flash | 43 | 12.86% → 98.46% | Relace | Fireworks | **+235.1%** |
-| DeepSeek V4 Pro 0423 | 9 | 7.69% → 23.86% | Relace | Baidu | **+115.5%** |
+| GLM 5.3 Flash | 42 | 12.86% → 98.46% | Relace | Fireworks | **+235.1%** |
+| Nemotron 3.5 Super VL | 9 | 13.33% → 80.0% | Crusoe | River | **+208.0%** |
+| DeepSeek V4 Pro 0423 | 10 | 7.69% → 27.43% | Relace | Baidu | **+142.6%** |
 | Nemotron 3 Ultra | 7 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
-| Kimi K3.1 Pro | 38 | 5.0% → 83.23% | Relace | Fireworks | **+49.0%** |
-| GLM 5.3 | 50 | 5.0% → 100.72% | Wafer | Pearl Research | **+36.3%** |
+| Kimi K3.1 Pro | 39 | 5.0% → 83.23% | Relace | Fireworks | **+49.0%** |
 
-The other 4 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
+The other 3 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
 `Overpay` is what routing on the visible column costs you against routing on the bill, at the same cache-hit mix as the table above. Closed-weight models do not appear here: their resellers all bill a cache read at the vendor's mandated fraction of their own input price, so the row really is one price. Every figure comes from OpenRouter's per-model endpoint list and is refreshed with the rest of the table.
 
