@@ -13,7 +13,7 @@ whatever the table said last.
 
 ## What one request costs today, on all 114 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-12**. The 12 cheapest of 114:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-13**. The 12 cheapest of 114:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -25,10 +25,10 @@ One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160
 | **$0.0065** | $194.19 | GLM 5.3 Flash (TEE) | $0.012 | flat |
 | **$0.0086** | $257.14 | DeepSeek V4.1 Flash 1017 (TEE) | $0.006 | flat |
 | **$0.0091** | $274.03 | GLM 5.3 Flash | $0.02 | flat |
-| **$0.0091** | $274.12 | GLM 5.2 | $0.006 | flat |
 | **$0.0095** | $284.05 | MiMo-V2.6-Pro | $0.0036 | flat |
 | **$0.0106** | $319.15 | Nemotron 3.5 Super VL | $0.02 | flat |
 | **$0.0146** | $438.44 | Solar Pro 4 | $0.03 | flat |
+| **$0.0163** | $488.19 | Hy4 | $0.021 | flat |
 
 `$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 114 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
 
@@ -42,10 +42,10 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 | --- | --- | --- | --- | --- | --- |
 | GLM 5.2 | 24 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
 | DeepSeek V4.1 Flash 1017 | 63 | 1.82% → 75.0% | Relace | Sail Research | **+443.6%** |
-| GLM 5.3 Flash | 44 | 12.86% → 98.46% | Relace | Fireworks | **+235.1%** |
+| GLM 5.3 Flash | 45 | 12.86% → 98.46% | Relace | Fireworks | **+235.1%** |
 | Nemotron 3 Ultra | 7 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
-| Kimi K3.1 Pro | 39 | 5.0% → 83.23% | Relace | Fireworks | **+49.0%** |
-| GLM 5.3 | 50 | 5.0% → 100.72% | Wafer | Pearl Research | **+36.3%** |
+| Kimi K3.1 Pro | 38 | 5.0% → 71.15% | Wafer | Fireworks | **+36.5%** |
+| GLM 5.3 | 51 | 5.0% → 100.72% | Wafer | Pearl Research | **+36.3%** |
 
 The other 4 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
