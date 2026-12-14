@@ -13,7 +13,7 @@ whatever the table said last.
 
 ## What one request costs today, on all 114 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-13**. The 12 cheapest of 114:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-14**. The 12 cheapest of 114:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -27,8 +27,8 @@ One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160
 | **$0.0091** | $274.03 | GLM 5.3 Flash | $0.02 | flat |
 | **$0.0095** | $284.05 | MiMo-V2.6-Pro | $0.0036 | flat |
 | **$0.0106** | $319.15 | Nemotron 3.5 Super VL | $0.02 | flat |
+| **$0.0108** | $324.35 | Muse Glimmer 30B | $0.02 | flat |
 | **$0.0146** | $438.44 | Solar Pro 4 | $0.03 | flat |
-| **$0.0163** | $488.19 | Hy4 | $0.021 | flat |
 
 `$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 114 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
 
@@ -36,18 +36,18 @@ The rows marked `peak/off-peak` bill by the clock, and the number above is the c
 
 ## Same model, different seller
 
-A catalogue reports one price per model. That price is whichever seller is cheapest **on the input column** this minute — not the vendor's own rate. Open-weight models are resold by many hosts, and a cache read can cost one host several times what it costs another. **15** of the models in this table cannot be read as a single price (23 of the 114 rows, counting `batch` variants separately):
+A catalogue reports one price per model. That price is whichever seller is cheapest **on the input column** this minute — not the vendor's own rate. Open-weight models are resold by many hosts, and a cache read can cost one host several times what it costs another. **16** of the models in this table cannot be read as a single price (25 of the 114 rows, counting `batch` variants separately):
 
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
 | GLM 5.2 | 24 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
 | DeepSeek V4.1 Flash 1017 | 63 | 1.82% → 75.0% | Relace | Sail Research | **+443.6%** |
-| GLM 5.3 Flash | 45 | 12.86% → 98.46% | Relace | Fireworks | **+235.1%** |
+| GLM 5.3 Flash | 46 | 12.86% → 98.46% | Relace | Fireworks | **+235.2%** |
+| DeepSeek V4 Pro 0423 | 10 | 7.69% → 24.65% | Relace | Baidu | **+121.1%** |
 | Nemotron 3 Ultra | 7 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
-| Kimi K3.1 Pro | 38 | 5.0% → 71.15% | Wafer | Fireworks | **+36.5%** |
 | GLM 5.3 | 51 | 5.0% → 100.72% | Wafer | Pearl Research | **+36.3%** |
 
-The other 4 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
+The other 5 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
 `Overpay` is what routing on the visible column costs you against routing on the bill, at the same cache-hit mix as the table above. Closed-weight models do not appear here: their resellers all bill a cache read at the vendor's mandated fraction of their own input price, so the row really is one price. Every figure comes from OpenRouter's per-model endpoint list and is refreshed with the rest of the table.
 
