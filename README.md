@@ -13,7 +13,7 @@ whatever the table said last.
 
 ## What one request costs today, on all 115 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-16**. The 12 cheapest of 115:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-17**. The 12 cheapest of 115:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -23,12 +23,12 @@ One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160
 | **$0.0039** | $116.89 | GLM 5.3 Flash `batch` | $0.009 | flat |
 | **$0.006** | $181.01 | Claude Haiku 5.5 | $0.01 | flat |
 | **$0.0065** | $194.19 | GLM 5.3 Flash (TEE) | $0.012 | flat |
+| **$0.0082** | $247.12 | Beam 1.0 501B A23B | $0.015 | flat |
 | **$0.0086** | $257.14 | DeepSeek V4.1 Flash 1017 (TEE) | $0.006 | flat |
 | **$0.0091** | $274.03 | GLM 5.3 Flash | $0.02 | flat |
 | **$0.0095** | $284.05 | MiMo-V2.6-Pro | $0.0036 | flat |
 | **$0.0106** | $319.15 | Nemotron 3.5 Super VL | $0.02 | flat |
 | **$0.0108** | $324.35 | Muse Glimmer 30B | $0.02 | flat |
-| **$0.0145** | $434.96 | Inkling 2 Small | $0.03 | flat |
 
 `$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 115 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
 
@@ -41,10 +41,10 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
 | GLM 5.2 | 24 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
-| DeepSeek V4.1 Flash 1017 | 62 | 0.33% → 75.0% | Relace | ModelRun | **+294.5%** |
+| DeepSeek V4.1 Flash 1017 | 61 | 0.33% → 75.0% | Relace | ModelRun | **+294.5%** |
 | DeepSeek V4 Pro 0423 | 10 | 7.69% → 22.52% | Relace | StreamLake | **+104.5%** |
-| Nemotron 3 Ultra | 7 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
-| Kimi K3.1 Pro | 43 | 5.0% → 100.25% | Relace | Fireworks | **+47.6%** |
+| Nemotron 3 Ultra | 8 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
+| Kimi K3.1 Pro | 46 | 5.0% → 96.64% | Relace | Fireworks | **+41.1%** |
 | GLM 5.3 | 54 | 5.0% → 100.72% | Wafer | Pearl Research | **+36.3%** |
 
 The other 8 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
