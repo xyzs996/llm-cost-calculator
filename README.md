@@ -13,7 +13,7 @@ whatever the table said last.
 
 ## What one request costs today, on all 115 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-18**. The 12 cheapest of 115:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-19**. The 12 cheapest of 115:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -27,8 +27,8 @@ One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160
 | **$0.0086** | $257.14 | DeepSeek V4.1 Flash 1017 (TEE) | $0.006 | flat |
 | **$0.0095** | $284.05 | MiMo-V2.6-Pro | $0.0036 | flat |
 | **$0.0106** | $319.15 | Nemotron 3.5 Super VL | $0.02 | flat |
-| **$0.0108** | $324.35 | Muse Glimmer 30B | $0.02 | flat |
 | **$0.0145** | $434.96 | Inkling 2 Small | $0.03 | flat |
+| **$0.0146** | $438.44 | Solar Pro 4 | $0.03 | flat |
 
 `$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 115 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
 
@@ -36,16 +36,16 @@ The rows marked `peak/off-peak` bill by the clock, and the number above is the c
 
 ## Same model, different seller
 
-A catalogue reports one price per model. That price is whichever seller is cheapest **on the input column** this minute — not the vendor's own rate. Open-weight models are resold by many hosts, and a cache read can cost one host several times what it costs another. **17** of the models in this table cannot be read as a single price (26 of the 115 rows, counting `batch` variants separately):
+A catalogue reports one price per model. That price is whichever seller is cheapest **on the input column** this minute — not the vendor's own rate. Open-weight models are resold by many hosts, and a cache read can cost one host several times what it costs another. **16** of the models in this table cannot be read as a single price (25 of the 115 rows, counting `batch` variants separately):
 
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
-| GLM 5.2 | 24 | 10.0% → 1884.06% | Relace | Wafer | **+478.7%** |
 | DeepSeek V4.1 Flash 1017 | 61 | 0.33% → 75.0% | Relace | ModelRun | **+294.5%** |
 | GLM 5.3 | 53 | 0.02% → 100.72% | Wafer | Cloudflare | **+200.7%** |
-| DeepSeek V4 Pro 0423 | 10 | 7.69% → 22.52% | Relace | StreamLake | **+104.5%** |
+| DeepSeek V4 Pro 0423 | 10 | 7.69% → 22.7% | Relace | StreamLake | **+105.8%** |
 | Nemotron 3 Ultra | 8 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
-| Kimi K3.1 Pro | 45 | 5.0% → 96.64% | Relace | Fireworks | **+41.1%** |
+| Kimi K2.5 | 2 | 16.67% → 30.0% | SiliconFlow | Azure | **+32.9%** |
+| Kimi K3.1 Pro | 46 | 5.0% → 74.88% | Wafer | Ornn | **+27.4%** |
 
 The other 8 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
