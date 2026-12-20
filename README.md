@@ -13,13 +13,13 @@ whatever the table said last.
 
 ## What one request costs today, on all 115 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-19**. The 12 cheapest of 115:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-20**. The 12 cheapest of 115:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
 | **$0.0019** | $55.56 | DeepSeek V4.1 Flash 1017 `batch` | $0.0029 | flat |
-| **$0.0029** | $85.71 | DeepSeek V4.1 Flash 1017 | $0.002 | flat |
 | **$0.003** | $90.50 | Claude Haiku 5.5 `batch` | $0.005 | flat |
+| **$0.0031** | $91.84 | DeepSeek V4.1 Flash 1017 | $0.0029 | flat |
 | **$0.0039** | $116.89 | GLM 5.3 Flash `batch` | $0.009 | flat |
 | **$0.006** | $181.01 | Claude Haiku 5.5 | $0.01 | flat |
 | **$0.0065** | $194.19 | GLM 5.3 Flash (TEE) | $0.012 | flat |
@@ -45,7 +45,7 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 | DeepSeek V4 Pro 0423 | 10 | 7.69% → 22.7% | Relace | StreamLake | **+105.8%** |
 | Nemotron 3 Ultra | 8 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
 | Kimi K2.5 | 2 | 16.67% → 30.0% | SiliconFlow | Azure | **+32.9%** |
-| Kimi K3.1 Pro | 46 | 5.0% → 74.88% | Wafer | Ornn | **+27.4%** |
+| Kimi K3 | 31 | 7.57% → 99.35% | Wafer | Wafer | **+21.2%** |
 
 The other 8 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
