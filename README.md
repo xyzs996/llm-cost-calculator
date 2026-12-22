@@ -11,40 +11,40 @@ whatever the table said last.
 
 <!-- price-table: 每天从价目表生成,别手改这一段 -->
 
-## What one request costs today, on all 120 models
+## What one request costs today, on all 123 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-21**. The 12 cheapest of 120:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-22**. The 12 cheapest of 123:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
-| **$0.0017** | $51.58 | DeepSeek V4.1 Flash 1214 `batch` | $0.002 | flat |
+| **$0.0017** | $51.68 | DeepSeek V4.1 Flash 1214 `batch` | $0.002 | flat |
 | **$0.0019** | $55.56 | DeepSeek V4.1 Flash 1017 `batch` | $0.0029 | flat |
 | **$0.003** | $90.50 | Claude Haiku 5.5 `batch` | $0.005 | flat |
 | **$0.0031** | $91.84 | DeepSeek V4.1 Flash 1017 | $0.0029 | flat |
 | **$0.0039** | $116.89 | GLM 5.3 Flash `batch` | $0.009 | flat |
+| **$0.0045** | $135.90 | DeepSeek V4.1 Flash 1214 | $0.009 | flat |
 | **$0.006** | $181.01 | Claude Haiku 5.5 | $0.01 | flat |
 | **$0.0065** | $194.19 | GLM 5.3 Flash (TEE) | $0.012 | flat |
-| **$0.0076** | $226.85 | DeepSeek V4.1 Flash 1214 | $0.0165 | flat |
 | **$0.0082** | $247.12 | Beam 1.0 501B A23B | $0.015 | flat |
 | **$0.0086** | $257.14 | DeepSeek V4.1 Flash 1017 (TEE) | $0.006 | flat |
 | **$0.0095** | $284.05 | MiMo-V2.6-Pro | $0.0036 | flat |
-| **$0.0106** | $319.15 | Nemotron 3.5 Super VL | $0.02 | flat |
+| **$0.0101** | $304.14 | GLM 5.3 Flash | $0.02 | flat |
 
-`$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 120 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
+`$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 123 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
 
 The rows marked `peak/off-peak` bill by the clock, and the number above is the catalogue's single figure; the page applies whichever side is in force at the minute you ask, and tells you what waiting is worth. Long-context tiers are a cliff, not marginal pricing — the page re-rates the whole request the moment your prompt crosses the threshold.
 
 ## Same model, different seller
 
-A catalogue reports one price per model. That price is whichever seller is cheapest **on the input column** this minute — not the vendor's own rate. Open-weight models are resold by many hosts, and a cache read can cost one host several times what it costs another. **17** of the models in this table cannot be read as a single price (30 of the 120 rows, counting `batch` variants separately):
+A catalogue reports one price per model. That price is whichever seller is cheapest **on the input column** this minute — not the vendor's own rate. Open-weight models are resold by many hosts, and a cache read can cost one host several times what it costs another. **17** of the models in this table cannot be read as a single price (31 of the 123 rows, counting `batch` variants separately):
 
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
-| DeepSeek V4.1 Flash 1214 | 61 | 0.13% → 70.0% | Relace | ModelRun | **+380.1%** |
-| DeepSeek V4.1 Flash 1017 | 61 | 0.33% → 75.0% | Relace | ModelRun | **+294.5%** |
-| GLM 5.3 | 52 | 0.02% → 100.72% | Relace | Cloudflare | **+205.3%** |
+| DeepSeek V4.1 Flash 1214 | 65 | 0.13% → 70.0% | Relace | ModelRun | **+380.1%** |
+| DeepSeek V4.1 Flash 1017 | 60 | 0.17% → 75.0% | Relace | ModelRun | **+294.5%** |
+| GLM 5.3 | 53 | 0.02% → 100.72% | Relace | Cloudflare | **+205.3%** |
 | DeepSeek V4 Pro 0423 | 10 | 7.69% → 22.52% | Relace | StreamLake | **+104.5%** |
-| Nemotron 3 Ultra | 8 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
+| Nemotron 3 Ultra | 7 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
 | Kimi K2.5 | 2 | 16.67% → 30.0% | SiliconFlow | Azure | **+32.9%** |
 
 The other 7 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
