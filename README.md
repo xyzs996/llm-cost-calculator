@@ -13,22 +13,22 @@ whatever the table said last.
 
 ## What one request costs today, on all 123 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-22**. The 12 cheapest of 123:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-23**. The 12 cheapest of 123:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
-| **$0.0017** | $51.68 | DeepSeek V4.1 Flash 1214 `batch` | $0.002 | flat |
+| **$0.0007** | $20.69 | DeepSeek V4.1 Flash 1214 | $0.0006 | flat |
+| **$0.0009** | $26.99 | DeepSeek V4.1 Flash 1214 `batch` | $0.001 | flat |
 | **$0.0019** | $55.56 | DeepSeek V4.1 Flash 1017 `batch` | $0.0029 | flat |
 | **$0.003** | $90.50 | Claude Haiku 5.5 `batch` | $0.005 | flat |
 | **$0.0031** | $91.84 | DeepSeek V4.1 Flash 1017 | $0.0029 | flat |
 | **$0.0039** | $116.89 | GLM 5.3 Flash `batch` | $0.009 | flat |
-| **$0.0045** | $135.90 | DeepSeek V4.1 Flash 1214 | $0.009 | flat |
 | **$0.006** | $181.01 | Claude Haiku 5.5 | $0.01 | flat |
 | **$0.0065** | $194.19 | GLM 5.3 Flash (TEE) | $0.012 | flat |
+| **$0.0072** | $217.48 | GLM 5.3 Flash | $0.015 | flat |
 | **$0.0082** | $247.12 | Beam 1.0 501B A23B | $0.015 | flat |
 | **$0.0086** | $257.14 | DeepSeek V4.1 Flash 1017 (TEE) | $0.006 | flat |
 | **$0.0095** | $284.05 | MiMo-V2.6-Pro | $0.0036 | flat |
-| **$0.0101** | $304.14 | GLM 5.3 Flash | $0.02 | flat |
 
 `$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 123 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
 
@@ -40,14 +40,14 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
-| DeepSeek V4.1 Flash 1214 | 65 | 0.13% → 70.0% | Relace | ModelRun | **+380.1%** |
-| DeepSeek V4.1 Flash 1017 | 60 | 0.17% → 75.0% | Relace | ModelRun | **+294.5%** |
+| DeepSeek V4.1 Flash 1017 | 61 | 0.17% → 75.0% | Relace | ModelRun | **+294.5%** |
 | GLM 5.3 | 53 | 0.02% → 100.72% | Relace | Cloudflare | **+205.3%** |
 | DeepSeek V4 Pro 0423 | 10 | 7.69% → 22.52% | Relace | StreamLake | **+104.5%** |
 | Nemotron 3 Ultra | 7 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
 | Kimi K2.5 | 2 | 16.67% → 30.0% | SiliconFlow | Azure | **+32.9%** |
+| Inkling 2 Small | 11 | 0.03% → 20.0% | PrimeIntellect | Cloudflare | **+19.2%** |
 
-The other 7 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
+The other 9 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
 `Overpay` is what routing on the visible column costs you against routing on the bill, at the same cache-hit mix as the table above. Closed-weight models do not appear here: their resellers all bill a cache read at the vendor's mandated fraction of their own input price, so the row really is one price. Every figure comes from OpenRouter's per-model endpoint list and is refreshed with the rest of the table.
 
