@@ -13,12 +13,13 @@ whatever the table said last.
 
 ## What one request costs today, on all 123 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-24**. The 12 cheapest of 123:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-25**. The 12 cheapest of 123:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
-| **$0.001** | $31.39 | DeepSeek V4.1 Flash 1214 `batch` | $0.001 | flat |
+| **$0.001** | $28.91 | DeepSeek V4.1 Flash 1214 `batch` | $0.001 | flat |
 | **$0.0019** | $55.56 | DeepSeek V4.1 Flash 1017 `batch` | $0.0029 | flat |
+| **$0.0028** | $82.52 | DeepSeek V4.1 Flash 1214 | $0.006 | flat |
 | **$0.003** | $90.50 | Claude Haiku 5.5 `batch` | $0.005 | flat |
 | **$0.003** | $91.38 | DeepSeek V4.1 Flash 1017 | $0.0029 | flat |
 | **$0.0039** | $116.89 | GLM 5.3 Flash `batch` | $0.009 | flat |
@@ -27,7 +28,6 @@ One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160
 | **$0.006** | $181.01 | Claude Haiku 5.5 | $0.01 | flat |
 | **$0.0065** | $194.19 | GLM 5.3 Flash (TEE) | $0.012 | flat |
 | **$0.0072** | $217.48 | GLM 5.3 Flash | $0.015 | flat |
-| **$0.0073** | $219.83 | DeepSeek V4.1 Flash 1214 | $0.018 | flat |
 | **$0.0082** | $247.12 | Beam 1.0 501B A23B | $0.015 | flat |
 
 `$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 123 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
@@ -40,12 +40,12 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
-| DeepSeek V4.1 Flash 1214 | 66 | 0.67% → 90.0% | Relace | ModelRun | **+408.9%** |
-| DeepSeek V4.1 Flash 1017 | 61 | 0.17% → 75.0% | Relace | ModelRun | **+294.5%** |
+| DeepSeek V4.1 Flash 1017 | 59 | 0.17% → 75.0% | Relace | ModelRun | **+294.5%** |
+| DeepSeek V4.1 Flash 1214 | 68 | 0.67% → 90.0% | Ornn | ModelRun | **+127.8%** |
 | DeepSeek V4 Pro 0423 | 9 | 7.69% → 22.47% | Relace | SiliconFlow | **+96.4%** |
-| GLM 5.3 | 50 | 5.0% → 100.72% | Relace | Tenstorrent | **+56.3%** |
+| Kimi K3.1 Pro | 44 | 4.17% → 50.0% | KT | Thinking Machines | **+83.5%** |
+| GLM 5.3 | 48 | 5.0% → 100.72% | Relace | Tenstorrent | **+56.3%** |
 | Nemotron 3 Ultra | 7 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
-| Kimi K2.5 | 2 | 16.67% → 30.0% | SiliconFlow | Azure | **+32.9%** |
 
 The other 8 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
