@@ -13,11 +13,11 @@ whatever the table said last.
 
 ## What one request costs today, on all 123 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-27**. The 12 cheapest of 123:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-28**. The 12 cheapest of 123:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
-| **$0.0008** | $25.25 | DeepSeek V4.1 Flash 1214 `batch` | $0.001 | flat |
+| **$0.0009** | $28.17 | DeepSeek V4.1 Flash 1214 `batch` | $0.001 | flat |
 | **$0.0019** | $55.56 | DeepSeek V4.1 Flash 1017 `batch` | $0.0029 | flat |
 | **$0.003** | $90.50 | Claude Haiku 5.5 `batch` | $0.005 | flat |
 | **$0.0039** | $116.89 | GLM 5.3 Flash `batch` | $0.009 | flat |
@@ -40,14 +40,14 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
-| DeepSeek V4.1 Flash 1214 | 67 | 0.67% → 90.0% | PrimaLabs | ModelRun | **+506.8%** |
-| DeepSeek V4.1 Flash 1017 | 57 | 0.17% → 27.75% | Wafer | ModelRun | **+211.5%** |
+| DeepSeek V4.1 Flash 1214 | 68 | 0.67% → 90.0% | PrimaLabs | ModelRun | **+506.8%** |
+| DeepSeek V4.1 Flash 1017 | 56 | 0.17% → 27.75% | Wafer | ModelRun | **+211.5%** |
 | DeepSeek V4 Pro 0423 | 10 | 7.69% → 22.47% | Relace | SiliconFlow | **+96.4%** |
 | Kimi K3.1 Pro | 47 | 4.17% → 50.0% | KT | Ornn | **+88.4%** |
 | Nemotron 3 Ultra | 7 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
-| GLM 5.3 | 46 | 5.0% → 100.0% | Wafer | Pearl Research | **+51.4%** |
+| GLM 5.3 | 44 | 5.0% → 100.0% | Wafer | Pearl Research | **+51.4%** |
 
-The other 7 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
+The other 8 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
 `Overpay` is what routing on the visible column costs you against routing on the bill, at the same cache-hit mix as the table above. Closed-weight models do not appear here: their resellers all bill a cache read at the vendor's mandated fraction of their own input price, so the row really is one price. Every figure comes from OpenRouter's per-model endpoint list and is refreshed with the rest of the table.
 
