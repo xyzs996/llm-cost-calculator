@@ -13,7 +13,7 @@ whatever the table said last.
 
 ## What one request costs today, on all 129 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-30**. The 12 cheapest of 129:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-31**. The 12 cheapest of 129:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -27,8 +27,8 @@ One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160
 | **$0.006** | $181.01 | Claude Haiku 5.5 | $0.01 | flat |
 | **$0.0065** | $194.19 | GLM 5.3 Flash (TEE) | $0.012 | flat |
 | **$0.0072** | $217.48 | GLM 5.3 Flash | $0.015 | flat |
-| **$0.0082** | $247.12 | Beam 1.0 501B A23B | $0.015 | flat |
 | **$0.0086** | $257.14 | DeepSeek V4.1 Flash 1017 (TEE) | $0.006 | flat |
+| **$0.0095** | $284.05 | MiMo-V2.6-Pro | $0.0036 | flat |
 
 `$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 129 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
 
@@ -40,14 +40,14 @@ A catalogue reports one price per model. That price is whichever seller is cheap
 
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
-| DeepSeek V4.1 Flash 1214 | 70 | 0.67% → 60.0% | PrimaLabs | ModelRun | **+525.1%** |
-| DeepSeek V4.1 Flash 1017 | 54 | 0.17% → 27.75% | Wafer | ModelRun | **+211.5%** |
-| Kimi K3.1 Pro | 47 | 4.17% → 50.0% | KT | Ornn | **+88.4%** |
+| DeepSeek V4.1 Flash 1017 | 54 | 0.17% → 27.75% | Wafer | Baidu | **+328.3%** |
 | Nemotron 3 Ultra | 7 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
 | GLM 5.3 | 46 | 5.0% → 100.0% | Wafer | Pearl Research | **+51.4%** |
+| Kimi K3.1 Pro | 46 | 4.17% → 50.0% | KT | Sail Research | **+47.4%** |
 | Inkling 2 Small | 11 | 0.03% → 20.0% | PrimeIntellect | Cloudflare | **+44.0%** |
+| Kimi K2.5 | 2 | 16.67% → 30.0% | SiliconFlow | Azure | **+32.9%** |
 
-The other 9 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
+The other 10 spread just as wide, but today the input column happens to land on the host that is also cheapest on the bill. That is luck, and it is re-drawn every time a seller reprices.
 
 `Overpay` is what routing on the visible column costs you against routing on the bill, at the same cache-hit mix as the table above. Closed-weight models do not appear here: their resellers all bill a cache read at the vendor's mandated fraction of their own input price, so the row really is one price. Every figure comes from OpenRouter's per-model endpoint list and is refreshed with the rest of the table.
 
