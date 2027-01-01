@@ -11,9 +11,9 @@ whatever the table said last.
 
 <!-- price-table: 每天从价目表生成,别手改这一段 -->
 
-## What one request costs today, on all 129 models
+## What one request costs today, on all 131 models
 
-One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2026-12-31**. The 12 cheapest of 129:
+One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160 output** tokens, the measured 95.6% cache-hit mix — priced against the catalogue read **2027-01-01**. The 12 cheapest of 131:
 
 | $ per request | $ per month | Model | $ cache read | Clock |
 | --- | --- | --- | --- | --- |
@@ -28,22 +28,22 @@ One coding-agent request — **382,560 cached input + 16,280 fresh input + 1,160
 | **$0.0065** | $194.19 | GLM 5.3 Flash (TEE) | $0.012 | flat |
 | **$0.0072** | $217.48 | GLM 5.3 Flash | $0.015 | flat |
 | **$0.0086** | $257.14 | DeepSeek V4.1 Flash 1017 (TEE) | $0.006 | flat |
-| **$0.0095** | $284.05 | MiMo-V2.6-Pro | $0.0036 | flat |
+| **$0.0086** | $257.14 | Kimi K3.2 Flash | $0.006 | flat |
 
-`$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 129 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
+`$ per month` is that request **1,000× a day for 30 days** — change either number, or your own cache-hit share, and the page re-prices all 131 side by side: <https://xyzs996.github.io/llm-cost-calculator/>
 
 The rows marked `peak/off-peak` bill by the clock, and the number above is the catalogue's single figure; the page applies whichever side is in force at the minute you ask, and tells you what waiting is worth. Long-context tiers are a cliff, not marginal pricing — the page re-rates the whole request the moment your prompt crosses the threshold.
 
 ## Same model, different seller
 
-A catalogue reports one price per model. That price is whichever seller is cheapest **on the input column** this minute — not the vendor's own rate. Open-weight models are resold by many hosts, and a cache read can cost one host several times what it costs another. **17** of the models in this table cannot be read as a single price (31 of the 129 rows, counting `batch` variants separately):
+A catalogue reports one price per model. That price is whichever seller is cheapest **on the input column** this minute — not the vendor's own rate. Open-weight models are resold by many hosts, and a cache read can cost one host several times what it costs another. **17** of the models in this table cannot be read as a single price (32 of the 131 rows, counting `batch` variants separately):
 
 | Model | Sellers | Cache read, low → high | Sorting by input picks | Cheapest on the bill | Overpay |
 | --- | --- | --- | --- | --- | --- |
-| DeepSeek V4.1 Flash 1017 | 54 | 0.17% → 27.75% | Wafer | Baidu | **+328.3%** |
+| DeepSeek V4.1 Flash 1017 | 54 | 0.17% → 27.75% | Wafer | Baidu | **+221.2%** |
 | Nemotron 3 Ultra | 7 | 20.0% → 40.0% | KT | Fireworks | **+52.7%** |
-| GLM 5.3 | 46 | 5.0% → 100.0% | Wafer | Pearl Research | **+51.4%** |
-| Kimi K3.1 Pro | 46 | 4.17% → 50.0% | KT | Sail Research | **+47.4%** |
+| GLM 5.3 | 44 | 5.0% → 100.0% | Wafer | Pearl Research | **+51.4%** |
+| Kimi K3.1 Pro | 47 | 4.17% → 50.0% | KT | Sail Research | **+47.4%** |
 | Inkling 2 Small | 11 | 0.03% → 20.0% | PrimeIntellect | Cloudflare | **+44.0%** |
 | Kimi K2.5 | 2 | 16.67% → 30.0% | SiliconFlow | Azure | **+32.9%** |
 
